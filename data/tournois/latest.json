@@ -24,203 +24,6 @@
   },
   {
     "club": {
-      "code": "67970070",
-      "lat": -21.376879,
-      "libelle": "TCM  ST JOSEPH",
-      "lng": 55.624283
-    },
-    "dateDebut": "2026-11-28",
-    "dateFin": "2026-11-29",
-    "distance": 9282362.0,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82683256",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "Tournoi de St Jo K25",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "ST JOSEPH"
-  },
-  {
-    "club": {
-      "code": "50030238",
-      "lat": 46.56146,
-      "libelle": "NEUVY LES MOULINS TC",
-      "lng": 3.289994
-    },
-    "dateDebut": "2026-11-28",
-    "dateFin": "2026-11-29",
-    "distance": 107222.46,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82686713",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K100 de l'automne à Neuvy (03)",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX",
-      "SD",
-      "SM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "NEUVY"
-  },
-  {
-    "club": {
-      "code": "59L00470",
-      "lat": 44.187244,
-      "libelle": "COMITE LOT ET GARONNE TENNIS",
-      "lng": 0.605422
-    },
-    "dateDebut": "2026-11-28",
-    "dateFin": "2026-11-28",
-    "distance": 286716.38,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82690391",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "Tournoi départemental ",
-    "naturesEpreuves": [
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "LE PASSAGE"
-  },
-  {
-    "club": {
-      "code": "59400110",
-      "lat": 43.77798,
-      "libelle": "MAGESCQ TC",
-      "lng": -1.214867
-    },
-    "dateDebut": "2026-11-28",
-    "dateFin": "2026-11-28",
-    "distance": 397218.9,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82697582",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25 TC Magescq",
-    "naturesEpreuves": [
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "MAGESCQ"
-  },
-  {
-    "club": {
-      "code": "57930414",
-      "lat": 48.960564,
-      "libelle": "CT ROSE DES VENTS",
-      "lng": 2.496218
-    },
-    "dateDebut": "2026-11-29",
-    "dateFin": "2026-11-29",
-    "distance": 266013.78,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82690055",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K100 CTRV",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "AULNAY SOUS BOIS"
-  },
-  {
-    "club": {
-      "code": "57780473",
-      "lat": 48.720062,
-      "libelle": "LES ESSARTS T.C.",
-      "lng": 1.895858
-    },
-    "dateDebut": "2026-11-29",
-    "dateFin": "2026-11-29",
-    "distance": 235368.19,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82690285",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25 de NOVEMBRE",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "LES ESSARTS LE ROI"
-  },
-  {
-    "club": {
-      "code": "60820688",
-      "lat": 44.1911,
-      "libelle": "MOLIERES T.C MALIVERT",
-      "lng": 1.2857
-    },
-    "dateDebut": "2026-11-29",
-    "dateFin": "2026-11-29",
-    "distance": 272324.16,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82707957",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "TOURNOI K25 SPÉCIAL DÉBUTANTS",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "VAZERAC"
-  },
-  {
-    "club": {
-      "code": "56600161",
-      "lat": 49.175568,
-      "libelle": "MESNILOIS TENNIS CLUB",
-      "lng": 2.288749
-    },
-    "dateDebut": "2026-11-29",
-    "dateFin": "2026-11-29",
-    "distance": 287570.38,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82702910",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25 pickleball",
-    "naturesEpreuves": [
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "LE MESNIL EN THELLE"
-  },
-  {
-    "club": {
       "code": "52220392",
       "lat": 48.67586,
       "libelle": "PLOUHA TENNIS CLUB",
@@ -243,31 +46,6 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "PLOUHA"
-  },
-  {
-    "club": {
-      "code": "62130577",
-      "lat": 43.684982,
-      "libelle": "TENNIS CLUB DE TRINQUETAILLE",
-      "lng": 4.609788
-    },
-    "dateDebut": "2026-11-29",
-    "dateFin": "2026-11-29",
-    "distance": 388353.6,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82706533",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "Trinquetaille Pickleball K25",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "ARLES"
   },
   {
     "club": {
@@ -639,30 +417,6 @@
   },
   {
     "club": {
-      "code": "62060302",
-      "lat": 43.74502,
-      "libelle": "TENNIS DES BAOUS",
-      "lng": 7.155623
-    },
-    "dateDebut": "2026-12-12",
-    "dateFin": "2026-12-12",
-    "distance": 520856.84,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82691064",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "circuit K100 PACA ",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "ST JEANNET"
-  },
-  {
-    "club": {
       "code": "50010422",
       "lat": 46.2483,
       "libelle": "VIRIAT TENNIS CLUB",
@@ -810,6 +564,30 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "BRIVE LA GAILLARDE"
+  },
+  {
+    "club": {
+      "code": "62060302",
+      "lat": 43.74502,
+      "libelle": "TENNIS DES BAOUS",
+      "lng": 7.155623
+    },
+    "dateDebut": "2026-12-12",
+    "dateFin": "2026-12-12",
+    "distance": 520856.84,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82691064",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "circuit K100 PACA ",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "ST JEANNET"
   },
   {
     "club": {
@@ -1087,30 +865,6 @@
   },
   {
     "club": {
-      "code": "60820055",
-      "lat": 44.157997,
-      "libelle": "TENNIS QUERCY CAUSSADAIS",
-      "lng": 1.542131
-    },
-    "dateDebut": "2026-12-19",
-    "dateFin": "2026-12-19",
-    "distance": 273251.97,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82689054",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25 Caussade",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "CAUSSADE"
-  },
-  {
-    "club": {
       "code": "60810327",
       "lat": 43.76811,
       "libelle": "REALMONT TENNIS CLUB",
@@ -1160,30 +914,6 @@
   },
   {
     "club": {
-      "code": "59178001",
-      "lat": 46.162354,
-      "libelle": "IMPACT STADIUM",
-      "lng": -1.091703
-    },
-    "dateDebut": "2026-12-19",
-    "dateFin": "2026-12-19",
-    "distance": 233772.9,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82710496",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25",
-    "naturesEpreuves": [
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "PERIGNY"
-  },
-  {
-    "club": {
       "code": "52290378",
       "lat": 47.857597,
       "libelle": "TREGUNC TENNIS CLUB",
@@ -1208,28 +938,75 @@
   },
   {
     "club": {
-      "code": "56590327",
-      "lat": 50.593224,
-      "libelle": "CLUB EMMERINOIS DE TENNIS",
-      "lng": 2.997169
+      "code": "56600214",
+      "lat": 49.224636,
+      "libelle": "TENNIS CLUB DU VEXIN-THELLE",
+      "lng": 1.944248
     },
-    "dateDebut": "2026-12-20",
-    "dateFin": "2026-12-20",
-    "distance": 451070.38,
+    "dateDebut": "2026-12-19",
+    "dateFin": "2026-12-19",
+    "distance": 291503.4,
     "favori": false,
     "idFavori": null,
-    "idHomologation": "FED_82695984",
+    "idHomologation": "FED_82709559",
     "inscriptionEnLigne": false,
-    "libelleTournoi": "TOURNOI D'EMMERIN",
+    "libelleTournoi": "K25 hiver du TCVT",
     "naturesEpreuves": [
       "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "TOURLY"
+  },
+  {
+    "club": {
+      "code": "60820055",
+      "lat": 44.157997,
+      "libelle": "TENNIS QUERCY CAUSSADAIS",
+      "lng": 1.542131
+    },
+    "dateDebut": "2026-12-19",
+    "dateFin": "2026-12-19",
+    "distance": 273251.97,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82689054",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K25 Caussade",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "CAUSSADE"
+  },
+  {
+    "club": {
+      "code": "59178001",
+      "lat": 46.162354,
+      "libelle": "IMPACT STADIUM",
+      "lng": -1.091703
+    },
+    "dateDebut": "2026-12-19",
+    "dateFin": "2026-12-19",
+    "distance": 233772.9,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82710496",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K25",
+    "naturesEpreuves": [
       "DM",
       "DX"
     ],
     "paiementEnLigne": false,
     "pratique": "PICKLE",
     "tournoiInterne": null,
-    "ville": "EMMERIN"
+    "ville": "PERIGNY"
   },
   {
     "club": {
@@ -1329,19 +1106,19 @@
   },
   {
     "club": {
-      "code": "58270775",
-      "lat": 49.355976,
-      "libelle": "BOURG ACHARD SAINT OUEN - T2R",
-      "lng": 0.890422
+      "code": "56590327",
+      "lat": 50.593224,
+      "libelle": "CLUB EMMERINOIS DE TENNIS",
+      "lng": 2.997169
     },
-    "dateDebut": "2026-12-22",
-    "dateFin": "2026-12-23",
-    "distance": 314953.8,
+    "dateDebut": "2026-12-20",
+    "dateFin": "2026-12-20",
+    "distance": 451070.38,
     "favori": false,
     "idFavori": null,
-    "idHomologation": "FED_82692848",
+    "idHomologation": "FED_82695984",
     "inscriptionEnLigne": false,
-    "libelleTournoi": "Tournoi K100 Pickleball T2R",
+    "libelleTournoi": "TOURNOI D'EMMERIN",
     "naturesEpreuves": [
       "DD",
       "DM",
@@ -1350,7 +1127,7 @@
     "paiementEnLigne": false,
     "pratique": "PICKLE",
     "tournoiInterne": null,
-    "ville": "ST OUEN DE THOUBERVILLE"
+    "ville": "EMMERIN"
   },
   {
     "club": {
@@ -1375,6 +1152,31 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "ISSOIRE"
+  },
+  {
+    "club": {
+      "code": "58270775",
+      "lat": 49.355976,
+      "libelle": "BOURG ACHARD SAINT OUEN - T2R",
+      "lng": 0.890422
+    },
+    "dateDebut": "2026-12-22",
+    "dateFin": "2026-12-23",
+    "distance": 314953.8,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82692848",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Tournoi K100 Pickleball T2R",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "ST OUEN DE THOUBERVILLE"
   },
   {
     "club": {
@@ -1653,6 +1455,30 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "CHAUMONT"
+  },
+  {
+    "club": {
+      "code": "59470097",
+      "lat": 44.12636,
+      "libelle": "NERAC TC",
+      "lng": 0.34371
+    },
+    "dateDebut": "2027-01-16",
+    "dateFin": "2027-01-17",
+    "distance": 300688.72,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82711740",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Tournoi Pickleball K25 DH et DX",
+    "naturesEpreuves": [
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "NERAC"
   },
   {
     "club": {
