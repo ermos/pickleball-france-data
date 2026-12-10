@@ -1403,6 +1403,31 @@
   },
   {
     "club": {
+      "code": "52358009",
+      "lat": 48.19109,
+      "libelle": "DINK'IT",
+      "lng": -1.72972
+    },
+    "dateDebut": "2027-01-16",
+    "dateFin": "2027-01-17",
+    "distance": 324495.1,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82724944",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K25 Dink'it - Janvier 2027",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "LA CHAPELLE DES FOUGERETZ"
+  },
+  {
+    "club": {
       "code": "56620427",
       "lat": 50.23268,
       "libelle": "AL AUXI-LE-CHATEAU",
@@ -1505,6 +1530,33 @@
   },
   {
     "club": {
+      "code": "52358009",
+      "lat": 48.19109,
+      "libelle": "DINK'IT",
+      "lng": -1.72972
+    },
+    "dateDebut": "2027-01-29",
+    "dateFin": "2027-01-31",
+    "distance": 324495.1,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82725285",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K100 de Janvier - Dink'it Pickleball",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX",
+      "SD",
+      "SM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "LA CHAPELLE DES FOUGERETZ"
+  },
+  {
+    "club": {
       "code": "67970009",
       "lat": -20.999348,
       "libelle": "TENNIS CLUB DE LA BAIE DE ST PAUL",
@@ -1551,6 +1603,82 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "LA MURE"
+  },
+  {
+    "club": {
+      "code": "50690614",
+      "lat": 45.84246,
+      "libelle": "TENNIS & PADEL CLUB DU BOIS D'ARS",
+      "lng": 4.75693
+    },
+    "dateDebut": "2027-01-31",
+    "dateFin": "2027-01-31",
+    "distance": 236328.77,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82694414",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K100 Altaiia - Limonest",
+    "naturesEpreuves": [
+      "DD",
+      "DM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "Limonest"
+  },
+  {
+    "club": {
+      "code": "56590017",
+      "lat": 51.045017,
+      "libelle": "RAQUETTES CLUB MALOUIN",
+      "lng": 2.406294
+    },
+    "dateDebut": "2027-01-31",
+    "dateFin": "2027-01-31",
+    "distance": 495340.97,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82723823",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K25 RCM Dunkerque-Malo",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "DUNKERQUE"
+  },
+  {
+    "club": {
+      "code": "59160154",
+      "lat": 45.657745,
+      "libelle": "ANGOULEME JS",
+      "lng": 0.153317
+    },
+    "dateDebut": "2027-02-05",
+    "dateFin": "2027-02-07",
+    "distance": 170086.27,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82725449",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Open d'Angouleme K100 DUPR 2/3",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX",
+      "SD",
+      "SM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "ANGOULEME"
   },
   {
     "club": {
@@ -1775,6 +1903,31 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "HERMES"
+  },
+  {
+    "club": {
+      "code": "59L00470",
+      "lat": 44.187244,
+      "libelle": "COMITE LOT ET GARONNE TENNIS",
+      "lng": 0.605422
+    },
+    "dateDebut": "2027-02-27",
+    "dateFin": "2027-02-27",
+    "distance": 286716.38,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82725479",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "Championnat Départemental",
+    "naturesEpreuves": [
+      "DX",
+      "SD",
+      "SM"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "LE PASSAGE"
   },
   {
     "club": {
