@@ -24,55 +24,6 @@
   },
   {
     "club": {
-      "code": "52290386",
-      "lat": 47.86827,
-      "libelle": "BENODET TENNIS CLUB",
-      "lng": -4.093825
-    },
-    "dateDebut": "2026-12-16",
-    "dateFin": "2026-12-16",
-    "distance": 472899.25,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82703898",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25 BENODET",
-    "naturesEpreuves": [
-      "DD",
-      "DM",
-      "DX"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "BENODET"
-  },
-  {
-    "club": {
-      "code": "53450527",
-      "lat": 47.863323,
-      "libelle": "T.C. SAINT HILAIRE SAINT MESMIN",
-      "lng": 1.835065
-    },
-    "dateDebut": "2026-12-18",
-    "dateFin": "2026-12-18",
-    "distance": 140160.06,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82690990",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "K25 Double mixte Jeunes",
-    "naturesEpreuves": [
-      "DD",
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "ST HILAIRE ST MESMIN"
-  },
-  {
-    "club": {
       "code": "52358009",
       "lat": 48.19109,
       "libelle": "DINK'IT",
@@ -641,29 +592,6 @@
   },
   {
     "club": {
-      "code": "55540124",
-      "lat": 48.556755,
-      "libelle": "AC BLAINVILLE-DAMELEVIERES",
-      "lng": 6.386019
-    },
-    "dateDebut": "2027-01-02",
-    "dateFin": "2027-01-02",
-    "distance": 401135.25,
-    "favori": false,
-    "idFavori": null,
-    "idHomologation": "FED_82722253",
-    "inscriptionEnLigne": false,
-    "libelleTournoi": "TMC K25 Pickleball",
-    "naturesEpreuves": [
-      "DM"
-    ],
-    "paiementEnLigne": false,
-    "pratique": "PICKLE",
-    "tournoiInterne": null,
-    "ville": "DAMELEVIERES"
-  },
-  {
-    "club": {
       "code": "61850433",
       "lat": 46.709785,
       "libelle": "TC RIEZ OCEAN",
@@ -739,6 +667,31 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "CHENNEVIERES SUR MARNE"
+  },
+  {
+    "club": {
+      "code": "55510066",
+      "lat": 49.137375,
+      "libelle": "CADM MOURMELON",
+      "lng": 4.359939
+    },
+    "dateDebut": "2027-01-09",
+    "dateFin": "2027-01-10",
+    "distance": 336681.16,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82728256",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K25 Interne Mourmelon",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "MOURMELON LE GRAND"
   },
   {
     "club": {
@@ -958,6 +911,31 @@
     "pratique": "PICKLE",
     "tournoiInterne": null,
     "ville": "AUXI LE CHATEAU"
+  },
+  {
+    "club": {
+      "code": "50420116",
+      "lat": 45.542297,
+      "libelle": "SURYQUOIS (TENNIS CLUB)",
+      "lng": 4.172098
+    },
+    "dateDebut": "2027-01-17",
+    "dateFin": "2027-01-17",
+    "distance": 212016.08,
+    "favori": false,
+    "idFavori": null,
+    "idHomologation": "FED_82714025",
+    "inscriptionEnLigne": false,
+    "libelleTournoi": "K25 PICKLEBALL 42",
+    "naturesEpreuves": [
+      "DD",
+      "DM",
+      "DX"
+    ],
+    "paiementEnLigne": false,
+    "pratique": "PICKLE",
+    "tournoiInterne": null,
+    "ville": "SURY LE COMTAL"
   },
   {
     "club": {
